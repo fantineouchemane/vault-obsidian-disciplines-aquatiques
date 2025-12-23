@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"ab541a7b8cfde0fa","x":-280,"y":-100,"width":360,"height":220,"color":"6","type":"file","file":"010-Accueil-Sports aquatiques.md"},
+		{"id":"e811282e32b6c550","x":-270,"y":760,"width":340,"height":310,"color":"2","type":"file","file":"060-Sports de rame.md"},
+		{"id":"870d4851c070d756","x":-720,"y":760,"width":340,"height":310,"color":"3","type":"file","file":"050-Sports de glisse.md"},
+		{"id":"337f0063bb267d2e","x":200,"y":760,"width":340,"height":310,"color":"#fc00c0","type":"file","file":"070-Sports à voile.md"},
+		{"id":"cbb5b92f1c3de22e","x":-1200,"y":760,"width":340,"height":310,"color":"4","type":"file","file":"040-Sports en piscine.md"},
+		{"id":"4a9ecae6aa85b663","x":680,"y":760,"width":340,"height":310,"color":"#0000f8","type":"file","file":"080-Sports subaquatiques.md"},
+		{"id":"1154d1174315b924","x":-280,"y":280,"width":360,"height":379,"color":"5","type":"file","file":"030-Disciplines aquatiques.md"},
+		{"id":"5b0b1751aacea43f","x":-440,"y":1200,"width":681,"height":81,"color":"1","type":"text","text":"Ce canvas représente la structure du **vault** et met en évidence l’organisation hiérarchique des **sports aquatiques**, de la page d’accueil aux grandes catégories disciplinaires."}
+	],
+	"edges":[
+		{"id":"748a9be2ea6e9525","fromNode":"ab541a7b8cfde0fa","fromSide":"bottom","toNode":"1154d1174315b924","toSide":"top","color":"6"},
+		{"id":"cbc260433f0df0c6","fromNode":"1154d1174315b924","fromSide":"bottom","toNode":"e811282e32b6c550","toSide":"top","color":"5"},
+		{"id":"22c5129328b55e91","fromNode":"1154d1174315b924","fromSide":"bottom","toNode":"cbb5b92f1c3de22e","toSide":"top","color":"5"},
+		{"id":"c1f7ff2aae7be8ee","fromNode":"1154d1174315b924","fromSide":"bottom","toNode":"870d4851c070d756","toSide":"top","color":"5"},
+		{"id":"76592553da60c5b8","fromNode":"1154d1174315b924","fromSide":"bottom","toNode":"337f0063bb267d2e","toSide":"top","color":"5"},
+		{"id":"b18bd9a9e630a847","fromNode":"1154d1174315b924","fromSide":"bottom","toNode":"4a9ecae6aa85b663","toSide":"top","color":"5"}
+	]
+}
